@@ -7,3 +7,12 @@
 """
 
 # TODO: Use the function once
+
+def line_generator(count):
+    for i in range(count):
+        print(f"Line {i + 1}")
+
+
+line = int(input("input_line: "))
+
+line_generator(line)
