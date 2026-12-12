@@ -9,3 +9,7 @@ cpu_choice = None
 
 # Challenge: TODO: Robust Input
 # Challenge: TODO: Multi-rounds
+
+if user_choice == "rock":
+    print("You chose a rock")
+if cpu_choice == "paper":

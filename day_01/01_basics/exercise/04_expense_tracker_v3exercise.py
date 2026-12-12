@@ -12,5 +12,8 @@ print(expense_3)
 total = expense_1 + expense_2 + expense_3
 print(total)
 
+print(f"{expense_1} + {expense_2} + {expense_3} = {total}")
+
+
 # TODO: Format this part using f-strings
-print(expense_1, "+", expense_2, "+", expense_3, "=", total)
+

@@ -8,6 +8,10 @@ print(expense_1)
 print(expense_2)
 print(expense_3)
 
+
+total = expense_1 + expense_2 + expense_3
+print(total)
+
 total = expense_1 + expense_2 + expense_3
 print(total)
 
