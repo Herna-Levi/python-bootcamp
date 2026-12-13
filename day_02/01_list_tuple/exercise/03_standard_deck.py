@@ -12,3 +12,7 @@ suits = ("Hearts", "Diamonds", "Clubs", "Spades")
     3 of Diamonds
     ...
 """
+for suit in suits:
+    for rank in ranks:
+        print(rank,"of",suit)
+

@@ -2,11 +2,15 @@
 country_codes = {
     "PH": "Philippines",
     "US": "United States",
+    "CH": "Switzerland",
+    "DE": "Germany",
+    "AT": "Austria",
+    "TW": "Taiwan",
+    "JP": "Japan",
+    "UK": "United Kingdom",
+    "PL": "Poland",
+    "CZ": "Czech Republic",
 }
 
-# TODO: Print the country for the given country code
-# TODO: If the key is not found, print Unknown
-country_code = input("Enter country code: ")
-
-# TODO: Print all codes
-# TODO: Print all countries
+for country_code in country_codes.values():
+    print(country_code)

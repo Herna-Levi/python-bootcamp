@@ -2,7 +2,15 @@
 country_codes = {
     "PH": "Philippines",
     "US": "United States",
+    "CH": "Switzerland",
+    "DE": "Germany",
+    "AT": "Austria",
+    "TW": "Taiwan",
+    "JP": "Japan",
+    "UK": "United Kingdom",
+    "PL": "Poland",
+    "CZ": "Czech Republic",
 }
 
-# TODO: Print the country for the given country code
-country_code = input("Enter country code: ")
+country_name = input("Enter country name:")
+print(country_codes[country_name])

@@ -6,10 +6,11 @@ completion = 0.35123
 
 print(" Mission Log ")
 print(f"Mission: {mission}")
-print(f"Distance: {distance_km} km")
-print(f"Duration: {days} days")
-print(f"Speed: {speed} km/h")
-print(f"Completion: {completion}")
+print(f"Distance: {distance_km:,.2f} km")
+print(f"Duration: {days:.0f} days")
+print(f"Speed: {speed:.2f} km/h")
+print(f"Completion: {completion:.3%}")
+
 
 # TODO: Follow the given format:
 """
@@ -21,3 +22,5 @@ print(f"Completion: {completion}")
     Completion: 35.123%
     =========================
 """
+text = 'center aligned'
+print(f"|{text:=^30}|")
