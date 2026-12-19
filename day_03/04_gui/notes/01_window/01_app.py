@@ -1,4 +1,4 @@
 from guizero import App
 
-app = App()
+app = App(title="Hello World",bg="blue")
 app.display()
