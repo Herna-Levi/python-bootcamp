@@ -15,8 +15,21 @@
         </nav>
     </header>
     <main>
-        <h2>Products</h2>
+        <h2>products</h2>
+        <table>
+            <tr>
+                <th>Products</th>
+                <th>Code</th>
+                <th>Stock</th>
+            </tr>
+            {% for product in products %}
+                {{product.product_code}} {{product.name}} {{product.stock}}
+             {% endfor %}
+            <tr>
         <!-- TODO: a table with one row per product: Code, Name (a link to its page), Stock, and a status tag -->
+
+
+
     </main>
 </body>
 </html>

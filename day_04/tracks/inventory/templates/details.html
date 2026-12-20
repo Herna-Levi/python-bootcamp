@@ -17,14 +17,17 @@
     <main>
         <a href="/products">Back to products</a>
         <section class="card">
+             <h2>{{ product.name }}</h2>
+             <table class="facts">
+                 <tr><th>Products</th><td>{{ product.product_code }}</td></tr>
+                 <tr><th>Name</th><td>{{ product.name }}</td></tr>
+                 <tr><th>Stock</th><td>{{ product.stock }}</td></tr>
             <!-- TODO: the product's Name, Product code, and Stock -->
 
             <!-- TODO (actions): one form each for Restock and Sell -->
 
             <!-- TODO (edit and remove): an Edit link and a Remove button -->
         </section>
-
-        <!-- TODO: the history, one line per entry -->
     </main>
 </body>
 </html>
